@@ -1,0 +1,17 @@
+Here is a general overview of the items in the mod.
+
+Note that the displayed **Source** and **Purpose** columns denote the mechanics of the default data pack internal to the mod. It is possible (maybe even likely!) that this information is inaccurate if you have other modpacks, datapacks or other such content-modifying things installed.
+
+|Item|Image|Source|Purpose|
+|---|---|---|---|
+|Flax Seeds|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_seeds.png)|Found by breaking grass.|Plant these seeds on any **Dirt**-like block to grow the **Flax** crop.|
+|Wicker Patch|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/wicker.png)|Made from **Sugarcane** and **Sticks**.|Craft this item into **Baskets**.|
+|Chain Mesh|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/chain_mesh.png)|Made from **Chain**.|Craft this item into **Chainmail Armor** pieces.|
+|Raw Plant Fibers|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/plant_fibers.png)|Sourced by breaking **Grass**, or crafted from **Grass** or **Dead Bushes**.|Craft this item into **Raw Fiber Bales**.|
+|Silk Wisps|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/silk_wisps.png)|Crafted from **Cobwebs**.|Craft this item into **Silk Thread**.|
+|Twine|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/twine.png)|Sourced from retted **Fiber Bales**.|This item can be used for crafting wherever **String** can.|
+|Silk Thread|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/silk.png)|Created from **Silk Wisps**.|This item can be used for crafting wherever **String** can.|
+|Flax Stalks|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_stalks.png)|Dropped from the **Flax** crop.|Used to create **Raw Fiber Bales**.|
+|Pale Flax Blossom|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_pale.png)|A common drop from fully-grown **Flax** plants.|Can be crafted into **Light Blue Dye.**|
+|Vibrant Flax Blossom|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_vibrant.png)|A less-common drop from fully-grown **Flax** plants.|Can be crafted into **Cyan Dye.**|
+|Exquisite Flax Blossom|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_purple.png)|A rare drop from fully-grown **Flax** plants.|Can be crafted into **Purple Dye.**|
