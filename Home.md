@@ -12,7 +12,7 @@ Note that the displayed **Source** and **Purpose** columns denote the mechanics 
 
 |Item|Image|Source|Purpose|
 |---|---|---|---|
-|Flax Seeds|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_seeds.png)|Found by breaking **Grass** or **Tall Grass**.|Plant these seeds on any **Dirt**-like block to grow the **Flax** crop.|
+|Flax Seeds|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_seeds.png)|Found by foraging **Grasses**.|Plant these seeds on any **Dirt**-like block to grow the **Flax** crop.|
 |Wicker Patch|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/wicker.png)|Made from **Sugarcane** and **Sticks**.|Craft this item into **Baskets**.|
 |Chain Mesh|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/chain_mesh.png)|Made from **Chain**.|Craft this item into **Chainmail Armor** pieces.|
 |Raw Plant Fibers|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/plant_fibers.png)|Sourced by breaking **Grass**, or crafted from **Grass** or **Dead Bushes**.|Craft this item into **Raw Fiber Bales**.|
