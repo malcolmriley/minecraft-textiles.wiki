@@ -3,7 +3,7 @@ A Warm Welcome to the **Wily-Textiles** Wiki!
 
 This is a mod about sourcing textile-like items from alternative sources.
 
-For detailed information about particular features, please refer to the links in the sidebar. If you're in a hurry, simply consult the summarized tables below, or click through the links in the first column of each table.
+For more detailed information about particular features, please refer to the links in the sidebar. If you're in a hurry, simply consult the summarized tables below, or click through the links in the first column of each table.
 
 ## Items Overview
 Here is a general overview of the items in the mod.
