@@ -3,7 +3,7 @@ A Warm Welcome to the **Wily-Textiles** Wiki!
 
 This is a mod about sourcing textile-like items from alternative sources.
 
-For detailed information about particular features, please refer to the links in the sidebar. If you're in a hurry, simply consult the summarized tables below.
+For detailed information about particular features, please refer to the links in the sidebar. If you're in a hurry, simply consult the summarized tables below, or click through the links in the first column of each table.
 
 ## Items Overview
 Here is a general overview of the items in the mod.
@@ -20,9 +20,9 @@ Note that the displayed **Source** and **Purpose** columns denote the mechanics 
 |Twine|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/twine.png)|Sourced from retted **Fiber Bales**.|This item can be used for crafting wherever **String** can.|
 |Silk Thread|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/silk.png)|Created from **Silk Wisps**.|This item can be used for crafting wherever **String** can.|
 |Flax Stalks|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_stalks.png)|Dropped from the **Flax** crop.|Used to create **Raw Fiber Bales**.|
-|Pale Flax Blossom|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_pale.png)|A common drop from fully-grown **Flax** plants.|Can be crafted into **Light Blue Dye.**|
-|Vibrant Flax Blossom|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_vibrant.png)|A less-common drop from fully-grown **Flax** plants.|Can be crafted into **Cyan Dye.**|
-|Exquisite Flax Blossom|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_purple.png)|A rare drop from fully-grown **Flax** plants.|Can be crafted into **Purple Dye.**|
+|[Pale Flax Blossom](wiki/Flax-Blossoms)|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_pale.png)|A common drop from fully-grown **Flax** plants.|Can be crafted into **Light Blue Dye.**|
+|[Vibrant Flax Blossom](wiki/Flax-Blossoms)|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_vibrant.png)|A less-common drop from fully-grown **Flax** plants.|Can be crafted into **Cyan Dye.**|
+|[Exquisite Flax Blossom](wiki/Flax-Blossoms)|![](https://github.com/malcolmriley/minecraft-textiles/blob/master/src/main/resources/assets/paragon_textiles/textures/item/flax_flower_purple.png)|A rare drop from fully-grown **Flax** plants.|Can be crafted into **Purple Dye.**|
 
 ## Blocks Overview
 Here is a general overview of Blocks available in the mod.
