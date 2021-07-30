@@ -1,3 +1,5 @@
+[**Home**](wiki)
+
 # Blocks
 - [Baskets](wiki/Baskets)
 - [Fabrics](wiki/Fabrics)
