@@ -10,6 +10,6 @@ These bolts of cloth can be used in crafting wherever **Wool** can, or just put 
 - **Wandering Traders** may deal in **Fabrics** as well, and will sometimes even be willing to buy them.
 
 ## For example...
-![](https://github.com/malcolmriley/minecraft-textiles/blob/master/wiki-images/example-fabrics.png)
+![](wiki/images/example-fabrics.png)
 
 Depicted: An assortment of colorful **Fabrics**.
