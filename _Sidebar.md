@@ -1,4 +1,4 @@
-[**Home**](wiki)
+[#Home](wiki)
 
 # Blocks
 - [Baskets](wiki/Baskets)
