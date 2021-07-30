@@ -9,6 +9,6 @@
 * Mature flax will yield **Flax Seeds**, **Flax Stalks** and occasionally [**Flax Blossoms**](Flax-Blossoms) when harvested.
 
 ## For Example...
-![Flax Crop Example](https://github.com/malcolmriley/minecraft-textiles/blob/master/wiki-images/example-flax-crop.png)
+![Flax Crop Example](images/example-flax-crop.png)
 
 Depicted: **Flax** at various growth stages growing on **Podzol**. The center stalk is fully mature and ready to be harvested.

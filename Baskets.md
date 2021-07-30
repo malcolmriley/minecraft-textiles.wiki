@@ -6,6 +6,6 @@ Crafted from **Wicker Patches**, the open face of these inventories can capture 
 * If a loose **Item** is within about a half-block of the open side, that item will be scooped into the inventory of the **Basket**.
 
 ## For Example:
-![](https://github.com/malcolmriley/minecraft-textiles/blob/master/wiki-images/example-baskets.png)
+![](images/example-baskets.png)
 
 Depicted: Three baskets - two on their sides and the center upright.
