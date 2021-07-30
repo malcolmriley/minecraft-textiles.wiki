@@ -5,10 +5,10 @@ This is a mod about sourcing textile-like items from alternative sources.
 
 For more detailed information about particular features, please refer to the links in the sidebar. If you're in a hurry, simply consult the summarized tables below, or click through the links in the first column of each table.
 
+Note that the displayed **Source** and **Purpose** columns denote the mechanics of the default data pack internal to the mod. It is possible (maybe even likely!) that this information is inaccurate if you have other modpacks, datapacks or other such content-modifying things installed.
+
 ## Items Overview
 Here is a general overview of the items in the mod.
-
-Note that the displayed **Source** and **Purpose** columns denote the mechanics of the default data pack internal to the mod. It is possible (maybe even likely!) that this information is inaccurate if you have other modpacks, datapacks or other such content-modifying things installed.
 
 |Item|Image|Source|Purpose|
 |---|---|---|---|
