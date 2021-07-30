@@ -1,4 +1,4 @@
-These bolts of cloth can be used in crafting wherever **Wool** can, or just put on display.
+These bolts of cloth can be used in crafting wherever **Wool** can, or just put on display. Up to nine can occupy the same block-space.
 
 - They come in 16 standard color varieties, and one "plain" variety.
 - **Plain Fabric** can be crafted from **Twine**.
