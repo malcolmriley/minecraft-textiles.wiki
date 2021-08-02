@@ -10,4 +10,4 @@
 - [Wood Stain, Wood Bleach](wiki/Wood-Recoloring)
 
 # Changelogs
-- [Version 0.1.0](wiki/Changelog-0.1.0)
+- [Version 0.1.*](wiki/Changelog-0.1)
