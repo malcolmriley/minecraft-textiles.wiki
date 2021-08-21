@@ -27,3 +27,7 @@
 
 ### **Improvements: Flax Crop**
 - Blocks of the **Flax Crop** will now break somewhat faster.
+
+# Version 0.1.2
+### **Bugfix: Villager Trading**
+- The Villager Trading feature did not properly distinguish between Villager professions, causing textile trades to be added to all villager professions and not just Shepherds. This issue has been fixed.
