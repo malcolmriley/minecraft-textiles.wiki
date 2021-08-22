@@ -1,13 +1,13 @@
 # Blocks
-- [Baskets](wiki/Baskets)
-- [Fabrics](wiki/Fabrics)
-- [Flax](wiki/Flax-Plants)
-- [Fiber Bales](wiki/Fiber-Bales)
+- [Baskets](https://github.com/malcolmriley/minecraft-textiles/wiki/Baskets)
+- [Fabrics](https://github.com/malcolmriley/minecraft-textiles/wiki/Fabrics)
+- [Flax](https://github.com/malcolmriley/minecraft-textiles/wiki/Flax-Plants)
+- [Fiber Bales](https://github.com/malcolmriley/minecraft-textiles/wiki/Fiber-Bales)
 
 # Items
-- [Flax Blossoms](wiki/Flax-Blossoms)
-- [Silk, Twine](wiki/String-Alternatives)
-- [Wood Stain, Wood Bleach](wiki/Wood-Recoloring)
+- [Flax Blossoms](https://github.com/malcolmriley/minecraft-textiles/wiki/Flax-Blossoms)
+- [Silk, Twine](https://github.com/malcolmriley/minecraft-textiles/wiki/String-Alternatives)
+- [Wood Stain, Wood Bleach](https://github.com/malcolmriley/minecraft-textiles/wiki/Wood-Recoloring)
 
 # Changelogs
-- [Version 0.1.*](wiki/Changelog-0.1)
+- [Version 0.1.*](https://github.com/malcolmriley/minecraft-textiles/wiki/Changelog-0.1)
