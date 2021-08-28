@@ -31,3 +31,8 @@
 # Version 0.1.2
 ### **Bugfix: Villager Trading**
 - The Villager Trading feature did not properly distinguish between Villager professions, causing textile trades to be added to all villager professions and not just Shepherds. This issue has been fixed.
+
+# Version 0.1.3
+### **Bugfix: Fabric Block Rendering**
+- Fixed: Bolts of Fabric placed in close proximity would trigger model face culling, creating visible "gaps" in the model since the inbuilt models aren't full-cube.
+- Fixed: Bolts of Fabric of different colors could not be placed on top of eachother due to faulty position validity checks.
