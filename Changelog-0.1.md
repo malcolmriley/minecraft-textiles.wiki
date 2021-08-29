@@ -36,3 +36,10 @@
 ### **Bugfix: Fabric Blocks**
 - **Fixed:** Bolts of Fabric placed in close proximity would trigger model face culling, creating visible "gaps" in the model since the inbuilt models aren't full-cube.
 - **Fixed:** Bolts of Fabric of different colors could not be placed on top of eachother due to faulty position validity checks.
+
+# Version 0.1.4
+### **Bugfix: Flax Crops**
+- **Fixed:** There was an error in the flax crop light level checking that caused the block to check against how much light it was emitting, rather than how much light it was receiving.
+
+### **Internal Changes**
+- Upgraded ForgeGradle
