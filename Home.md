@@ -36,3 +36,5 @@ Here is a general overview of Blocks available in the mod.
 |[Raw Fiber Bale](wiki/Fiber-Bales)|![Raw Fiber Bale](images/fiber-small.png)|Crafted from **Flax Stalks** or **Raw Plant Fibers**.|Immersing in water (retting) will eventually yield **Twine**.|
 |[Basket](wiki/baskets)|![](images/basket-small.png)|Crafted from **Wicker Patches**.|Has a 4x4 inventory, and the open side can capture dropped Items.|
 |[Fabrics](wiki/Fabrics)|![](images/fabric-yellow-small.png)|Crafted from **Wool** at an improved yield.|Useable in crafting wherever **Wool** is.|
+|[Bundles of Feathers](wiki/Feather-Bundles)|![](images/feathers-small.png)|Crafted from 3x3 **Feathers**.|Stores feathers, and breaks your fall but breaks itself in the process.|
+|[Cushions](wiki/Cushions)|![](images/cushion-small.png)|Crafted from **Wool** or **Fabric**, some **String** and a soft interior.|A cushy stackable slab that reduces more fall damage the higher they are stacked.|
