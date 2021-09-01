@@ -12,5 +12,6 @@
 - [Wood Stain, Wood Bleach](https://github.com/malcolmriley/minecraft-textiles/wiki/Wood-Recoloring)
 
 # Changelogs
+- [Directory](https://github.com/malcolmriley/minecraft-textiles/wiki/Changelogs)
 - [Version 0.1.*](https://github.com/malcolmriley/minecraft-textiles/wiki/Changelog-0.1)
 - [Version 0.2.*](https://github.com/malcolmriley/minecraft-textiles/wiki/Changelog-0.2)
