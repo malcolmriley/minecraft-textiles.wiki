@@ -8,10 +8,10 @@ If you're interested in using this mod's items in your recipes, you might be int
 |`forge:grass`|Grass, Tall Grass|
 |`forge:seeds`|Flax Seeds|
 |`forge:wool`|Fabrics (all varieties)|
-|`forge:wool/`<color>|Colored Fabrics|
+|`forge:wool/`\<color\>|Colored Fabrics|
 |`minecraft:wool`|Fabrics (all varieties)|
-|`minecraft:wool/`<color>|Colored Fabrics|
-|`minecraft:small_flowers/`<color>|Flax Blossoms (all varieties)|
+|`minecraft:wool/`\<color\>|Colored Fabrics|
+|`minecraft:small_flowers/`\<color\>|Flax Blossoms (all varieties)|
 |`paragon_textiles:cushions`|Cushions (all varieties)|
 
 ## Block Tags
