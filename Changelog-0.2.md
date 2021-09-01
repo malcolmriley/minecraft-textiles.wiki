@@ -1,5 +1,5 @@
 # Version 0.2.0
-## **Feature: Bundled Feathers**
+### **Feature: Bundled Feathers**
 - A 3x3 group of **Feathers** can be crafted into a **Bundle of Feathers**, and crafted back into nine **Feathers** as needed.
 - These blocks can be simply used as a condensed storage solution, or placed into the world.
 - An entity falling onto a **Bundle of Feathers** will experience reduced fall damage, but the **Bundle of Feathers** will be broken. The fall distance threshold and damage reduction are both configurable.
