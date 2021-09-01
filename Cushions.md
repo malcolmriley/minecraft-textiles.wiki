@@ -12,6 +12,8 @@ Crafted from **Wool** or **Fabrics** and some **String** around a squishy core o
 ## For Example...
 ![](images/example-cushions.png)
 
+Depited: An assortment of **Cushions**.
+
 ## Cushion Stack Explanation
 The way cushions in a stack reduce fall damage bears some further explanation:
 - By default, each **Cushion** in an uninterrupted vertical stack will reduce effective fall distance by 20%. This is multiplicative, so a stack of 3 cushions will reduce the fall damage by about half. The precise formula used for fall reduction is `(EffectiveDistance) = (RealDistance) * (1.0 - (Reduction)^(CushionQuantity))`.
