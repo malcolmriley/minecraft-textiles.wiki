@@ -16,7 +16,7 @@ Depited: An assortment of **Cushions**.
 
 ## Cushion Stack Explanation
 The way cushions in a stack reduce fall damage bears some further explanation:
-- By default, each **Cushion** in an uninterrupted vertical stack will reduce effective fall distance by 20%. This is multiplicative, so a stack of 3 cushions will reduce the fall damage by about half. The precise formula used for fall reduction is `(EffectiveDistance) = (RealDistance) * (1.0 - (Reduction)^(CushionQuantity))`.
+- By default, each **Cushion** in an uninterrupted vertical stack will reduce effective fall distance by 20%. This is multiplicative, so a stack of 3 cushions will reduce the fall damage by about half. The precise formula used for fall reduction is `(EffectiveDistance) = (RealDistance) * (1.0 - (Reduction))^(CushionQuantity)`.
 - If there is *any* gap, full block or otherwise, in the vertical stack of **Cushions**, the remaining **Cushions** below will not be counted. The number of full block spaces examined below the initially landed-upon block is four by default, but this value can be changed by configuration.
 - The axial orientation of the **Cushion** does not matter if there are two occupying the same block space, but if there is only one, whether or not it is counted for fall reduction depends on whether any side of it is flush with the block above.
 
