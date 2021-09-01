@@ -3,6 +3,8 @@
 - [Fabrics](https://github.com/malcolmriley/minecraft-textiles/wiki/Fabrics)
 - [Flax](https://github.com/malcolmriley/minecraft-textiles/wiki/Flax-Plants)
 - [Fiber Bales](https://github.com/malcolmriley/minecraft-textiles/wiki/Fiber-Bales)
+- [Cushions](https://github.com/malcolmriley/minecraft-textiles/wiki/Cushions)
+- [Feather Bundles](https://github.com/malcolmriley/minecraft-textiles/wiki/Feather-Bundles)
 
 # Items
 - [Flax Blossoms](https://github.com/malcolmriley/minecraft-textiles/wiki/Flax-Blossoms)
