@@ -1,1 +1,1 @@
-[**Return to Overview**](wiki/Home)
+[**Return to Overview**](Home)
