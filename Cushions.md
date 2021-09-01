@@ -19,6 +19,7 @@ The way cushions in a stack reduce fall damage bears some further explanation:
 - The axial orientation of the **Cushion** does not matter if there are two occupying the same block space, but if there is only one, whether or not it is counted for fall reduction depends on whether any side of it is flush with the block above.
 
 An illustrative example follows:
+
 ![](images/example-cushions-fall.png)
 
 Assuming that an entity falls upon the topmost block in these three columns of cushions:
