@@ -18,6 +18,7 @@
 - Additionally, **Birch** wooden items can be converted into **Jungle** wooden items using **Wood Stain** and any kind of **Pink Dye** as a little help to get started.
 
 # Version 0.1.1
+## Improvements
 ### **Improvements: Fabric Blocks**
 - **Fabric Blocks** are now flammable and will be incinerated by **Fire** and **Lava**.
 - Flowing fluids (such as water) will displace **Fabric Blocks**, dropping them.
