@@ -7,6 +7,7 @@
 * It does not require irrigation, but does require a light level of 8 or more to grow.
 * Fertilizers (such as **Bone Meal**) will work on **Flax**.
 * Mature flax will yield **Flax Seeds**, **Flax Stalks** and occasionally [**Flax Blossoms**](Flax-Blossoms) when harvested.
+* Flax can be harvested more quickly with **Shears**.
 
 ## For Example...
 ![Flax Crop Example](images/example-flax-crop.png)

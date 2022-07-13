@@ -9,6 +9,7 @@ Many of the features in the mod are configurable to a certain degree. Below is a
 - The growth rate of the **Flax Crop** can be modified.
 - The minimum light level that **Flax** requires in order to grow can be modified.
 - The rate at which **Fiber Bales** mature into **Retted Fiber Bales** can be modified.
+- The break speed bonus provided by **Shears** on **Flax Crop** blocks can be modified.
 
 ## Cushions and Padding
 - The feature of **Cushions** or **Bundles of Feathers** reducing effective fall distance when landed upon can be disabled.
