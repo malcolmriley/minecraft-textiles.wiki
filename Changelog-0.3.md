@@ -11,7 +11,7 @@
 ### **Bugfix: Server Crash while calculating Basket capture area**
 - Fixed a crash-bug on dedicated servers related to the computation of the capture area of sideways **Basket** blocks.
 ### **Improvement: Basket Placement**
-- When a player places a basket while crouching will orient the open face of the basket towards that player.
+- When a player places a basket while crouching, the basket will orient such that the the open face of the basket is towards that player.
 - Otherwise, the open face of the basket will face opposite of the solid face of the block it is placed against.
 - This makes it easier to place a basket sideways on open ground without having to first place another block to place the basket against.
 ### **Improvement: Flax Crop**
