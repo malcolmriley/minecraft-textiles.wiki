@@ -17,3 +17,13 @@
 ### **Improvement: Flax Crop**
 - Flax crops can now be broken more quickly with **Shears** (and similar items from other mods, hopefully)
 - By default, **Shears** will break **Flax Crops** twice as fast as by hand, but this can be changed in the configuration file.
+
+# Version 0.3.3
+### **Improvement: Silk Touch Retted Fiber Bales**
+- With **Silk Touch** it is now possible to reclaim fully-retted fiber bales. For what purpose? You decide!
+- Feature suggested by *ZephyrWindSpirit*, thank you!
+### **Improvement: Compostable Everything!**
+- What an oversight! How did this not occur to me?
+- **Plant Fibers**, **Flax Seeds** and **Flax Flowers** (all types) create compost on par with low-quality items such as **Grass** or **Saplings** - 30% increment chance per item contributed.
+- **Flax Stalks** and **Fiber Bales** (all types) create compost on par with higher-quality items such as **Apples** or **Melon Slices** - 65% increment chance per item contributed.
+- Feature suggested by *ZephyrWindSpirit*, much gratitude!
