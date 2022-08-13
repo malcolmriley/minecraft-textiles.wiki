@@ -27,3 +27,11 @@
 - **Plant Fibers**, **Flax Seeds** and **Flax Flowers** (all types) create compost on par with low-quality items such as **Grass** or **Saplings** - 30% increment chance per item contributed.
 - **Flax Stalks** and **Fiber Bales** (all types) create compost on par with higher-quality items such as **Apples** or **Melon Slices** - 65% increment chance per item contributed.
 - Feature suggested by *ZephyrWindSpirit*, much gratitude!
+
+# Version 0.3.4
+### **Bugfix: Client Crash when playing on server with WilyTextiles not present**
+- Fixed a crash caused by breaking blocks when playing on a server that does not have WilyTextiles installed
+- Bug identified and investigated by *ZephyrWindSpirit*, thanks again!
+### **Improvement: Visually stagger Flax Crop model placement**
+- Visually staggers the placement of Flax Crop models in relation to the related block, much like other "tall plants" like **Roses** or **Tall Grass**
+- Cosmetic only, no gameplay change - crop hitbox remains the same.
